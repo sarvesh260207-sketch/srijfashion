@@ -381,6 +381,16 @@ if(ADDRESS)$('#addr')[0].textContent=ADDRESS;
 }
 </style>
 
+
+<style>
+/* The hero wordmark is an opening title only: fade it as soon as the curtains move. */
+#door .plate.brand-lockup{
+  opacity:calc(1 - min(1,var(--p,0) * 55))!important;
+  transition:none!important;
+  pointer-events:none;
+}
+</style>
+
 </html>
 <style>/* Editorial scroll-linked typography */
 

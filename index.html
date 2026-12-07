@@ -125,10 +125,10 @@ footer{max-width:64rem;margin:5rem auto 0;padding-top:1.5rem;border-top:1px soli
 #collections .collection-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(.65rem,1.5vw,1.2rem)}
 #collections .collection-card{min-width:0;overflow:hidden;border-radius:18px;background:var(--card);border:1px solid var(--line);box-shadow:0 14px 36px rgba(12,26,69,.10);transition:transform .35s ease,box-shadow .35s ease}
 #collections .collection-card:hover{transform:translateY(-7px);box-shadow:0 22px 44px rgba(12,26,69,.17)}
-#collections .collection-card img{display:block;width:100%;height:clamp(150px,22vw,290px);object-fit:cover;object-position:center;transition:transform .6s ease}
+#collections .collection-card img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;image-rendering:auto;transition:transform .6s ease}
 #collections .collection-card:hover img{transform:scale(1.045)}
 #collections .collection-card h3{margin:0;padding:1rem .85rem 1.15rem;text-align:center;font:1rem/1.35 Gloock,Georgia,serif;color:var(--ink)}
-@media(max-width:760px){#collections .collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#collections .collection-card:last-child{grid-column:1/-1;max-width:calc(50% - .35rem);width:100%;justify-self:center}#collections .collection-card img{height:clamp(180px,55vw,300px)}}
+@media(max-width:760px){#collections .collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#collections .collection-card:last-child{grid-column:1/-1;max-width:calc(50% - .35rem);width:100%;justify-self:center}#collections .collection-card img{height:auto;max-height:none;object-fit:contain}}
 @media(max-width:390px){#collections .collection-card h3{font-size:.9rem;padding:.8rem .5rem 1rem}}
 </style>
 </head>
@@ -206,11 +206,11 @@ footer{max-width:64rem;margin:5rem auto 0;padding-top:1.5rem;border-top:1px soli
       <p>Discover timeless drapes, thoughtful details and occasion-ready styles from SriJ Fashion.</p>
     </header>
     <div class="collection-grid">
-      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/v1796618129/WhatsApp_Image_2026-11-30_at_02.13.13.jpg" alt="Kanchipuram silk saree collection" loading="lazy" decoding="async"><h3>Kanchipuram Silk Sarees</h3></article>
-      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/v1796618122/WhatsApp_Image_2026-11-30_at_02.13.12.jpg" alt="Banarasi saree collection" loading="lazy" decoding="async"><h3>Banarasi Sarees</h3></article>
-      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/v1796618111/WhatsApp_Image_2026-11-30_at_02.12.16_2.jpg" alt="Designer bridal blouse collection" loading="lazy" decoding="async"><h3>Designer Blouses</h3></article>
-      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/v1796618108/WhatsApp_Image_2026-11-30_at_02.12.16_3.jpg" alt="Occasion lehenga collection" loading="lazy" decoding="async"><h3>Occasion Lehengas</h3></article>
-      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/v1796618106/WhatsApp_Image_2026-11-30_at_02.12.16_4.jpg" alt="Men's silk kurta collection" loading="lazy" decoding="async"><h3>Men's Silk Kurtas</h3></article>
+      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/f_auto,q_100,w_1600,c_limit/v1796618129/WhatsApp_Image_2026-11-30_at_02.13.13.jpg" alt="Kanchipuram silk saree collection" loading="lazy" decoding="async"><h3>Kanchipuram Silk Sarees</h3></article>
+      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/f_auto,q_100,w_1600,c_limit/v1796618122/WhatsApp_Image_2026-11-30_at_02.13.12.jpg" alt="Banarasi saree collection" loading="lazy" decoding="async"><h3>Banarasi Sarees</h3></article>
+      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/f_auto,q_100,w_1600,c_limit/v1796618111/WhatsApp_Image_2026-11-30_at_02.12.16_2.jpg" alt="Designer bridal blouse collection" loading="lazy" decoding="async"><h3>Designer Blouses</h3></article>
+      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/f_auto,q_100,w_1600,c_limit/v1796618108/WhatsApp_Image_2026-11-30_at_02.12.16_3.jpg" alt="Occasion lehenga collection" loading="lazy" decoding="async"><h3>Occasion Lehengas</h3></article>
+      <article class="collection-card"><img src="https://res.cloudinary.com/no8q48dc/image/upload/f_auto,q_100,w_1600,c_limit/v1796618106/WhatsApp_Image_2026-11-30_at_02.12.16_4.jpg" alt="Men's silk kurta collection" loading="lazy" decoding="async"><h3>Men's Silk Kurtas</h3></article>
     </div>
   </div>
 </section>

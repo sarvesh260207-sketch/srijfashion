@@ -284,7 +284,6 @@ function frame(){
     x.it.forEach(({e})=>{
       const drift=(1.0-p)*42-21;
       e.style.setProperty('--copy-y',drift.toFixed(1)+'px');
-      e.style.setProperty('--copy-opacity',K((p+.08)/.2)*K((1.08-p)/.2).toFixed(3));
     });
     for(const{e,a,b}of x.it)e.style.setProperty('--v',red?1:K(Math.min((p-a)/.08,(b-p)/.08)).toFixed(3));
     x.ch.forEach((c,i)=>c.classList.toggle('on',i===Math.min(x.ch.length-1,Math.floor(p*x.ch.length))));
@@ -404,7 +403,7 @@ if(ADDRESS)$('#addr')[0].textContent=ADDRESS;
   transform:translate3d(0,var(--copy-y,0px),0);
   transition:none;
 }
-.pin .cap{opacity:var(--copy-opacity,1)}
+.pin .cap{opacity:var(--v,0)}
 .pin .cap h1,.pin .cap h2{letter-spacing:-.018em}
 .pin .cap p{letter-spacing:.025em}
 #thread{width:2px;left:8px;opacity:.9}
@@ -458,4 +457,31 @@ if(ADDRESS)$('#addr')[0].textContent=ADDRESS;
 #door .cap.mid>p:not(.hint){margin-top:1.25rem;font-size:clamp(1rem,2vw,1.25rem);font-weight:600;letter-spacing:.015em}
 #door .cap.mid .hint{margin-top:.8rem}
 @media(max-width:520px){.plate.brand-lockup{width:min(88vw,420px);padding:1.35rem 1.2rem;border-radius:18px}}
+</style>
+
+
+<style>
+/* Aisle captions: one message at a time, with a consistent safe text area. */
+#aisle .cap.low{
+  left:50%;right:auto;width:min(94vw,1120px);
+  bottom:clamp(4.8rem,11vh,8rem);
+  padding-inline:clamp(.8rem,2.5vw,2rem);
+  transform:translateX(-50%) translateY(calc((1 - var(--v,0)) * 28px));
+  text-align:center;
+  opacity:var(--v,0);
+}
+#aisle .cap.low h2{
+  max-width:100%;margin:0 auto;
+  font-size:clamp(2rem,5.2vw,4.2rem);
+  line-height:1.12;letter-spacing:-.025em;
+  text-wrap:balance;
+}
+@media(max-width:700px){
+  #aisle .cap.low{bottom:clamp(5.2rem,12vh,7rem);width:94vw}
+  #aisle .cap.low h2{font-size:clamp(1.75rem,7.2vw,2.8rem);line-height:1.15}
+}
+@media(max-height:650px){
+  #aisle .cap.low{bottom:4.4rem}
+  #aisle .cap.low h2{font-size:clamp(1.7rem,4.5vw,3rem)}
+}
 </style>
